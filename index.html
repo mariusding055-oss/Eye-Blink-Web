@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Shift Your Sight — NewFontVF</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+  <h1>SHIFT YOUR SIGHT</h1>
+  <div class="readout"><span>Coordinate</span><b id="coordOut">100, 100</b></div>
+</header>
+
+<main>
+  <div class="display" id="display">
+    <div id="glyph" aria-live="polite">A</div>
+
+    <div class="eye" id="sun" tabindex="0" role="slider"
+         aria-label="Eye. Arrow keys move it: left and right change Shadow Stretch, up and down change Shadow Tilt.">
+      <div class="eye-inner">
+        <img src="eye.jpg" alt="" onerror="this.hidden=true;this.nextElementSibling.removeAttribute('hidden')">
+        <svg viewBox="0 0 96 64" hidden aria-hidden="true">
+          <path d="M4 32 Q48 -8 92 32 Q48 72 4 32Z" fill="#fffaf0" stroke="#F2552C" stroke-width="3" stroke-linejoin="round"/>
+          <defs><clipPath id="lid"><path d="M4 32 Q48 -8 92 32 Q48 72 4 32Z"/></clipPath></defs>
+          <g clip-path="url(#lid)"><g id="iris">
+            <circle cx="48" cy="32" r="15" fill="#1d1a16"/>
+            <circle cx="53" cy="26" r="3.5" fill="#f6f1e4"/>
+          </g></g>
+        </svg>
+      </div>
+    </div>
+  </div>
+</main>
+
+<nav class="strip" id="strip" aria-label="Choose a letter"></nav>
+
+<script src="script.js"></script>
+</body>
+</html>
